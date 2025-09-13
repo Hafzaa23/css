@@ -1,0 +1,12 @@
+
+/*css background:color, img ,size,position,repeat,attachment,opacity,shrthand */
+h1{
+    background-color: aqua;
+    background-image: url(boy.jpg) ; width:2000px; height:2000px;
+    
+    background-size:auto;
+    background-position:left;
+    background-repeat: repeat-x;
+    background-attachment:fixed;
+}
+

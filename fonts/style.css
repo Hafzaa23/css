@@ -1,0 +1,33 @@
+/*google fonts waad boqan kadha*/
+h1{
+ font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-style: italic;
+font-size:large;
+font-weight:bolder;
+font-variant: small-caps;
+}
+
+.serif{
+    font-family:'Times New Roman', Times, serif;
+    font-style: normal;
+    font-size: 30px;
+    font-weight: bold;
+    font-variant: small-caps;
+    line-height: 3em;
+}
+.sanserif{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-size: 14px;
+    font-weight: bolder;
+    font-variant:small-caps;
+    line-height: 4em;
+}
+.monospace{
+    font-family: 'lucida console', Courier, monospace;
+    font-style: oblique;
+    font-size:1.875em;
+    font-weight: bold;
+    font-variant: small-caps;
+    line-height: 5em;
+}

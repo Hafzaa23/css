@@ -1,0 +1,15 @@
+
+h1{
+    color: blue;
+    text-align: center;
+}
+div{
+    border: solid 2px red;
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    margin:30px  50px 20px 20px ;
+    display: inline-block;
+    padding: 30px 30px 10px 60px;
+    
+}

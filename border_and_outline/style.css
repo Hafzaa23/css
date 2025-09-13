@@ -1,0 +1,97 @@
+.dotted{
+    border-style:dotted;
+}
+.dashed {
+    border-style:dashed;
+}
+.solid{
+    border-style:solid;
+}
+.double{
+    border-style:double;
+}
+.groove{
+    border-style:groove;
+}
+.ridge{
+    border-style:ridge;
+}
+.inset{
+    border-style:inset;
+}
+.outset{
+    border-style:outset;
+}
+.none{
+    border-style:none
+}
+.hidden{
+    border-style:hidden;
+}
+.mix{
+    border-style:dotted dashed solid double;
+}
+body{
+    background-color: antiquewhite;
+}
+
+.dhuuban{
+    border:1px solid black;
+    outline-style:solid;
+    outline-color:red;
+    outline-width:thin;
+}
+.dhexdhexaad{
+    border:1px solid black;
+    outline-style:solid;
+    outline-color:red;
+    outline-width:medium;
+}
+.buuran{
+    border:1px solid black;
+    outline-style:solid;
+    outline-color:red;
+    outline-width:thick;
+}
+.cabir{
+    border:1px solid black;
+    outline-style:solid;
+    outline-color:red;
+    outline-width:4px;
+    outline-offset:5px;
+    margin-left: 5opx;
+}
+
+.one_border{
+    border-style: ridge;
+    border-width: 10px;
+    border-color:red;
+    border-radius: 20px;
+}
+h1{
+    border-top-color: blue!important;
+    border-top-width: 30px !important;
+    border-top-style:solid !important;
+
+    border-left-color:green!important;
+    border-left-width: 30px !important;
+    border-left-style:solid !important;
+}
+h6{
+    border-style: ridge;
+    border-color:blueviolet;
+    border-width: 8px;
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    background-image: url(me.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    outline-style: ridge;
+    outline-color: green;
+    outline-width: 8px;
+    outline-offset: 10px;
+    margin-left: 50px;
+
+}
+
